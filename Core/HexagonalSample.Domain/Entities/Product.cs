@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace HexagonalSample.Domain.Entities
+﻿namespace HexagonalSample.Domain.Entities
 {
     public class Product : BaseEntity
     {
@@ -12,7 +6,6 @@ namespace HexagonalSample.Domain.Entities
         public decimal UnitPrice { get; set; }
         public int? CategoryId { get; set; }
 
-        //Relational Properties
         public virtual Category Category { get; set; }
     }
 }
